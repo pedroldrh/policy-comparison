@@ -14,7 +14,7 @@ const principles = [
   {
     title: "Uncertainty Acknowledged",
     description:
-      "Economics is complex. We assign confidence levels to causal claims and explicitly flag what remains unresolved or contested among experts.",
+      "Economics is complex. We explicitly flag what remains unresolved or contested among experts rather than presenting conclusions as settled fact.",
   },
 ];
 

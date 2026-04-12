@@ -7,7 +7,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Separator } from "@/components/ui/separator";
-import { MetricPill } from "@/components/metric-pill";
+
 import type { Topic } from "@/data/policy-data";
 
 function AdminColumn({
@@ -136,31 +136,14 @@ export function ComparisonSection({
           </div>
         </div>
 
-        {/* Confidence + Unresolved */}
-        <div className="mt-12 flex flex-col gap-8 sm:flex-row sm:gap-16">
-          <div>
-            <h4 className="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-stone-400">
-              Causal Confidence
-            </h4>
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2">
-                <span className="text-xs text-stone-500">Biden:</span>
-                <MetricPill level={topic.confidence.biden} />
-              </div>
-              <div className="flex items-center gap-2">
-                <span className="text-xs text-stone-500">Trump:</span>
-                <MetricPill level={topic.confidence.trump} />
-              </div>
-            </div>
-          </div>
-          <div className="flex-1">
-            <h4 className="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-stone-400">
-              What Remains Unresolved
-            </h4>
-            <p className="text-sm leading-relaxed text-stone-500">
-              {topic.unresolved}
-            </p>
-          </div>
+        {/* Unresolved */}
+        <div className="mt-12">
+          <h4 className="mb-3 text-sm font-semibold uppercase tracking-[0.15em] text-stone-400">
+            What Remains Unresolved
+          </h4>
+          <p className="text-sm leading-relaxed text-stone-500">
+            {topic.unresolved}
+          </p>
         </div>
       </div>
     </section>

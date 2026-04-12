@@ -1,5 +1,3 @@
-export type ConfidenceLevel = "High" | "Medium" | "Low";
-
 export interface AdminPolicy {
   summary: string;
   mechanism: string;
@@ -20,10 +18,6 @@ export interface Topic {
   biden: AdminPolicy;
   trump: AdminPolicy;
   evidence: Evidence[];
-  confidence: {
-    biden: ConfidenceLevel;
-    trump: ConfidenceLevel;
-  };
   unresolved: string;
 }
 
@@ -70,7 +64,7 @@ export const topics: Topic[] = [
         trump: "Direct increase from tariffs; cost split between firms and consumers",
       },
     ],
-    confidence: { biden: "High", trump: "Medium" },
+
     unresolved:
       "The exact share of the 2022 inflation peak attributable to domestic stimulus versus global supply shocks (pandemic, Ukraine war) remains debated. The long-term inflationary impact of 2025 tariffs is still unfolding.",
   },
@@ -116,7 +110,7 @@ export const topics: Topic[] = [
         trump: "Declining in real terms",
       },
     ],
-    confidence: { biden: "High", trump: "Medium" },
+
     unresolved:
       "How much of Biden-era recovery was natural post-pandemic rebound versus policy-driven? What is the long-term impact of immigration restrictions on labor supply and wages under Trump?",
   },
@@ -162,7 +156,7 @@ export const topics: Topic[] = [
         trump: "Trend suggests persistent challenge",
       },
     ],
-    confidence: { biden: "Medium", trump: "Medium" },
+
     unresolved:
       "The interaction between inflation and real wage growth is complex. Long-term impact of fiscal and immigration policy on income distribution remains uncertain under both administrations.",
   },
@@ -208,7 +202,7 @@ export const topics: Topic[] = [
         trump: "Slower growth",
       },
     ],
-    confidence: { biden: "High", trump: "Medium" },
+
     unresolved:
       "Long-term productivity impact of Biden-era infrastructure and technology investments. Whether Trump-era tax cuts and deregulation will meaningfully boost long-run GDP growth.",
   },
@@ -254,7 +248,7 @@ export const topics: Topic[] = [
         trump: "Possible long-term boost; magnitude debated",
       },
     ],
-    confidence: { biden: "Medium", trump: "Medium" },
+
     unresolved:
       "The optimal relationship between tax rates, public investment, and economic growth remains the central debate. Neither approach has a clear empirical edge in long-run GDP outcomes.",
   },
@@ -300,7 +294,7 @@ export const topics: Topic[] = [
         trump: "Steadily increasing",
       },
     ],
-    confidence: { biden: "High", trump: "High" },
+
     unresolved:
       "The sustainability of the national debt and the long-term consequences of both administrations' fiscal policies remain the critical open question. Neither party has offered a credible path to fiscal balance.",
   },
@@ -346,7 +340,7 @@ export const topics: Topic[] = [
         trump: "Modest growth, affected by trade uncertainty",
       },
     ],
-    confidence: { biden: "High", trump: "High" },
+
     unresolved:
       "Whether Biden's industrial policy investments will deliver lasting competitive advantage. Whether Trump's tariffs can achieve meaningful structural change in trade patterns without long-run GDP costs.",
   },
@@ -392,7 +386,7 @@ export const topics: Topic[] = [
         trump: "Potential long-term GDP reduction",
       },
     ],
-    confidence: { biden: "High", trump: "High" },
+
     unresolved:
       "The optimal balance between border security, immigration management, and economic needs remains contentious. Long-term effects on demographics, labor force, and the economy require continued study.",
   },
@@ -438,7 +432,7 @@ export const topics: Topic[] = [
         trump: "Inflation continued to affect cost of living, at a more moderate rate",
       },
     ],
-    confidence: { biden: "High", trump: "Medium" },
+
     unresolved:
       "The role of government in the housing market — regulation versus deregulation, subsidies versus market mechanisms — remains a central debate. Neither approach has demonstrably solved the affordability crisis.",
   },
@@ -484,7 +478,7 @@ export const topics: Topic[] = [
         trump: "Persistent",
       },
     ],
-    confidence: { biden: "Medium", trump: "High" },
+
     unresolved:
       "The optimal level of financial regulation remains debated. Whether deregulation-driven gains are sustainable or create fragility. The long-term impact on wealth inequality under both approaches is uncertain.",
   },
@@ -530,7 +524,7 @@ export const topics: Topic[] = [
         trump: "Focus on domestic protection, with risk of global isolation",
       },
     ],
-    confidence: { biden: "High", trump: "Medium" },
+
     unresolved:
       "Whether Biden's industrial investments will produce lasting competitive advantage. Whether tariff protection can achieve meaningful structural change in U.S. manufacturing without reducing overall competitiveness.",
   },
@@ -576,7 +570,7 @@ export const topics: Topic[] = [
         trump: "Lesser emphasis",
       },
     ],
-    confidence: { biden: "High", trump: "High" },
+
     unresolved:
       "The optimal balance between regulation and market freedom remains the central debate. Long-term effects on market structure, innovation, and consumer welfare under both approaches are uncertain.",
   },

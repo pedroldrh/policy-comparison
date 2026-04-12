@@ -1,7 +1,6 @@
 "use client";
 
 import { Card, CardContent } from "@/components/ui/card";
-import { MetricPill } from "@/components/metric-pill";
 import { topics } from "@/data/policy-data";
 
 export function TopicNav() {
@@ -26,10 +25,6 @@ export function TopicNav() {
                     <p className="mb-4 text-xs leading-relaxed text-stone-500 line-clamp-3">
                       {topic.summary}
                     </p>
-                  </div>
-                  <div className="flex gap-2">
-                    <MetricPill level={topic.confidence.biden} />
-                    <MetricPill level={topic.confidence.trump} />
                   </div>
                 </CardContent>
               </Card>
